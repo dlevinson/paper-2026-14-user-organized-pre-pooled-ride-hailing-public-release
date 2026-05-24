@@ -1,0 +1,6 @@
+relative_path,size_bytes,sha256,release_status,notes
+data/used_with_createRequest 2.csv,4777955,23a65686537ca23f1990bc0ace5d99972a9a228d4f35d6a4b42655db0e5db332,public_cleared,Wenyang Hao confirmed this file can be published.
+code/UPR-Mixed logit code with Stata.do,10979,610c2a4335d399e96ecf33816bedcc011f19c8e2121d59d94986eb93ca92d9a5,public_cleared,Author-supplied code; may reference private inputs.
+code/data organize for mixed_logit.ipynb,17836,db53c4b6e9b94064ac1eac7873cc8bd76efbc2bafef39d3e5cd71d0f87423a23,public_cleared_outputs_cleared,Author-supplied notebook copied with saved outputs removed.
+code/First round comments-TRD.ipynb,59433,c4abf207d7b41711826009ea50d9e5d2e4531023ff72995e5012cfe191d07cef,public_cleared_outputs_cleared,Author-supplied notebook copied with saved outputs removed.
+code/README.md,1084,669547eeb01012651af65353691bc360661e20d04d62cd1a0e76a77cff7499c9,public_cleared,Code notes.
