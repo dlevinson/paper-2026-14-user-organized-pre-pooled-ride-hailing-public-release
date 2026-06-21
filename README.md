@@ -1,11 +1,22 @@
 # UPR Public Data and Code Subset
 
+## Contribution
+
+These paired papers introduce and analyze User-organized Pre-pooled Ride-hailing (UPR), a decentralized form of shared mobility coordinated within trust-based communities. The Transportation Research Part D paper explains how travel conditions, community trust, privacy, and environmental attitudes shape UPR adoption, while the Travel Behaviour and Society paper contributes a bagging-enhanced heterogeneous ensemble method for predicting mode choice and identifying important adoption factors.
+
 Generated: 2026-05-25
 
 This repository contains the public-cleared subset for the shared Wenyang Hao UPR survey work used by:
 
 - `paper-2026-03` - Estimating Mode Choice In Decentralized Shared Mobility, Travel Behaviour and Society. https://doi.org/10.1016/j.tbs.2026.101287
 - `paper-2026-14` - User-organized pre-pooled ride-hailing: exploring a new mode, Transportation Research Part D. https://doi.org/10.1016/j.trd.2026.105422
+
+## Papers
+
+- [`paper/Estimating_Mode_Choice_Decentralized_Shared_Mobility_TBS_2026.pdf`](paper/Estimating_Mode_Choice_Decentralized_Shared_Mobility_TBS_2026.pdf)
+- [`paper/User_Organized_Pre_Pooled_Ride_Hailing_TRD_2026.pdf`](paper/User_Organized_Pre_Pooled_Ride_Hailing_TRD_2026.pdf)
+
+Both are author-deposited copies. Their publication terms remain separate from the repository's code and data license boundaries.
 
 ## Public-Cleared Assets
 
@@ -30,4 +41,4 @@ This repository is intentionally separate from the private preservation reposito
 
 ## License Status
 
-Public visibility was cleared by Wenyang Hao on 2026-05-25. No explicit reuse license has been selected yet, so do not assume open reuse rights beyond public access. See `LICENSE_STATUS.md`.
+Public visibility was cleared by Wenyang Hao on 2026-05-25. Author-created code is released under the MIT License. No broader reuse license has been selected for the public data file, so do not assume data reuse rights beyond public access. See `LICENSE.md` and `LICENSE_STATUS.md`.
