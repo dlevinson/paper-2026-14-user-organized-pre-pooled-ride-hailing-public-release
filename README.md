@@ -8,7 +8,7 @@ Generated: 2026-05-25
 
 This repository contains the public-cleared subset for the shared Wenyang Hao UPR survey work used by:
 
-- `paper-2026-03` - Estimating Mode Choice In Decentralized Shared Mobility, Travel Behaviour and Society. https://doi.org/10.1016/j.tbs.2026.101287
+- `paper-2026-03` - Estimating mode choice in decentralized shared mobility: A bagging-enhanced heterogeneous ensemble method. Travel Behaviour and Society 44 (2026), 101287. https://doi.org/10.1016/j.tbs.2026.101287 The shared survey subset applies to this paper. The code in this repository is for the companion TRD paper.
 - `paper-2026-14` - User-organized pre-pooled ride-hailing: exploring a new mode, Transportation Research Part D. https://doi.org/10.1016/j.trd.2026.105422
 
 ## Papers
